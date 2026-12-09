@@ -1,0 +1,13 @@
+# 環境
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# YOLOの出力・重み
+runs/
+weights/
+*.pt
+
+# 変換で生成されるデータ：データが大きすぎたら追跡を切る。
+# data/yolo_dataset/

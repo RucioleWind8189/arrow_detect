@@ -1,0 +1,118 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "target",
+      "points": [
+        [
+          1680.1582744226475,
+          590.2385455907288
+        ],
+        [
+          2451.0884106663634,
+          1366.1747216801825
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "arrow_hit",
+      "points": [
+        [
+          2206.9137953315408,
+          950.8302106290307
+        ],
+        [
+          2226.023229293805,
+          969.0339842139365
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "arrow_hit",
+      "points": [
+        [
+          1936.6767169599107,
+          795.8307421497825
+        ],
+        [
+          1920.827660356137,
+          811.6797987535562
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "arrow_hit",
+      "points": [
+        [
+          2138.6657026699563,
+          1169.0674694714899
+        ],
+        [
+          2155.3298536133525,
+          1183.5580355092259
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "arrow_hit",
+      "points": [
+        [
+          2074.253611200679,
+          1309.1643014273757
+        ],
+        [
+          2090.274130689444,
+          1324.1512390136395
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "arrow_hit",
+      "points": [
+        [
+          2413.647161707651,
+          1062.1259622835403
+        ],
+        [
+          2427.4131994435,
+          1075.7108679439175
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "20250625_182552.jpg",
+  "imageData": null,
+  "imageHeight": 3000,
+  "imageWidth": 4000
+}
