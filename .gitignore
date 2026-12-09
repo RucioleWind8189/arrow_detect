@@ -11,3 +11,6 @@ weights/
 
 # 変換で生成されるデータ：データが大きすぎたら追跡を切る。
 # data/yolo_dataset/
+
+# 画像重かったので省く
+data/raw_images/*jpg
