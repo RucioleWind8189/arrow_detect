@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "dataset" / "raw_images"
 OUT = ROOT / "dataset" / "yolo_dataset"
 
-CLASSES = ["target", "arrow_hit" ,"arrow_miss"] #番号は0,1,2
+CLASSES = ["target", "arrow"] #番号は0,1,2
 VAL_RATIO = 0.2
 random.seed(0)
 
