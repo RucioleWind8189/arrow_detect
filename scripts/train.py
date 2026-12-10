@@ -3,7 +3,7 @@ from ultralytics import YOLO
 
 ROOT = Path(__file__).resolve().parent.parent
 
-model = YOLO(str(ROOT / "weights" / "yolo11n-obb.pt"))
+model = YOLO("yolo11n-obb.pt")
 model.train(
     data=str(ROOT / "dataset" / "yolo_dataset" / "data.yaml"),
     epochs=100,
