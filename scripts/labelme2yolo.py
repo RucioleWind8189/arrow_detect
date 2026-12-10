@@ -26,13 +26,18 @@ for i, jf in enumerate(json_files):
     lines = []
     for s in data["shapes"]:
         if s["label"] not in CLASSES:
+             continue
+        pts = s["points"]
+        if len(pts) == 2: # rectangle:[左上、右下]を4隅展開
+            (xa, ya), (xb,yb) = pts
+            x1, x2 = min(xa, xb), max(xa, xb)
+            y1, y2 = min(ya, yb), max(ya, yb)
+            pts = [[x1, y1], [x2, y1], [x2, y2], [x1, y2]]
+        elif len(pts) != 4:
+            print(f"スキップ: {jf.name} の {s['label']} は点数が {len(pts)} です")
             continue
-        xs = [p[0] for p in s["points"]]
-        ys = [p[1] for p in s["points"]]
-        x1, x2, y1, y2 = min(xs), max(xs), min(ys), max(ys)
-        cx, cy = (x1 + x2) / 2 /w, (y1 + y2) / 2 / h
-        bw, bh = (x2 - x1) / w, (y2 - y1) / h
-        lines.append(f"{CLASSES.index(s['label'])} {cx:.6f} {cy:.6f} {bw:.6f} {bh:.6f}")
+        coords = " ".join(f"{px / w:.6f} {py / h:.6f}" for px, py in pts)
+        lines.append(f"{CLASSES.index(s['label'])} {coords}")
 
     img = RAW / data["imagePath"]
     shutil.copy(img, OUT / "images" / split / img.name)
@@ -43,8 +48,7 @@ train: images/train
 val: images/val
 names:
     0: target
-    1: arrow_hit
-    2: arrow_miss
+    1: arrow
 """
 (OUT / "data.yaml").write_text(yaml, encoding="utf-8")
 
